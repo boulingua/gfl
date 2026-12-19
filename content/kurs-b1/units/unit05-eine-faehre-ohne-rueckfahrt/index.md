@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Eine Fähre im Südpazifik“ auf dem Lernblatt an. Fa
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Το απευθείας φέρι φτάνει στο νησί σε είκοσι λεπτά, αλλά δεν μεταφέρει ποδήλατα τις ημέρες με πολύ κόσμο. Η μακρύτερη διαδρομή διαρκεί πενήντα λεπτά και έχει πάντα χώρο για ποδήλατα. Η ομάδα μας πρέπει να φτάσει στο νησί πριν ξεκινήσει το εργαστήριο στις δέκα. Το πρώτο σκάφος σε κάθε διαδρομή αναχωρεί στις εννιά. Θα μπορούσαμε να αφήσουμε τα ποδήλατα στο σπίτι, αν και η αίθουσα είναι μακριά με τα πόδια από τον λιμάνι.
+Το απευθείας φέρι φτάνει στο νησί σε είκοσι λεπτά, αλλά δεν μεταφέρει ποδήλατα τις ημέρες με πολύ κόσμο. Η μεγαλύτερη διαδρομή διαρκεί πενήντα λεπτά και έχει πάντα χώρο για ποδήλατα. Η ομάδα μας πρέπει να φτάσει στο νησί πριν ξεκινήσει το εργαστήριο στις δέκα. Το πρώτο σκάφος σε κάθε διαδρομή αναχωρεί στις εννιά. Θα μπορούσαμε να αφήσουμε τα ποδήλατα στο σπίτι, αν και η αίθουσα είναι μακριά με τα πόδια από τον λιμάνι.
 {{< /tl >}}
 
 Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirkung verändern könnte. Lass einen Partner deine Entscheidung prüfen.
@@ -75,7 +75,7 @@ Trenne Beschreibung und Bewertung. Markiere ein Wort, dessen Austausch die Wirku
 **Aus dem Text**
 
 {{< tl block >}}
-Το · μακρύτερη · δέκα · λιμάνι
+Το · μεγαλύτερη · δέκα · λιμάνι
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -136,7 +136,7 @@ Gib deinem Gegenüber zuerst nur eine Fassung. Bitte um eine kurze Zusammenfassu
 3. Vergleiche die vollständige Schreibweise mit dem folgenden Abschnitt.
 
 {{< tl block >}}
-μακρύτερη
+μεγαλύτερη
 {{< /tl >}}
 
 Bei Aufgabe 4 muss die erste Antwort aus dem Text hervorgehen. Die zusätzliche Frage geht darüber hinaus. Bei Aufgabe 5 bleibt die Kernaussage erhalten. Eine andere Formulierung ist möglich, wenn sie den Zusammenhang wahrt.

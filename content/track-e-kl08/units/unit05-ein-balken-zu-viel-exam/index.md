@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Ο γραφικός πίνακας για το αγαπημένο μάθημα δείχνει για μια τάξη με 25 παιδιά συνολικά 34 ψήφους. Αρχικά υποψιαζόμαστε ένα σφάλμα στον υπολογισμό. Μετά ξαναδιαβάζουμε την ερώτηση και βλέπουμε δύο κενά πεδία. Κάθε παιδί μπορούσε να αναφέρει δύο μαθήματα. Έξι παιδιά ανέφεραν μόνο ένα μάθημα.
+Ο γραφικός πίνακας για το αγαπημένο μάθημα δείχνει για μια τάξη με 25 παιδιά συνολικά 34 ψήφους. Αρχικά υποψιαζόμαστε ένα σφάλμα στον υπολογισμό. Μετά ξαναδιαβάζουμε την ερώτηση και βλέπουμε δύο κενά πεδία. Κάθε παιδί μπορούσε να αναφέρει δύο μαθήματα. Δεκαέξι παιδιά ανέφεραν μόνο ένα μάθημα.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern
@@ -79,7 +79,7 @@ Vergleiche jede Antwort mit der zugehörigen Aufgabenstellung. Prüfe besonders 
 2. Je ein Punkt für eine präzise beantwortbare Frage, die zutreffende Antwort und eine thematisch passende offene Frage. Als Bezug für die erste Frage eignet sich etwa der folgende Ausschnitt.
 
 {{< tl block >}}
-Έξι παιδιά ανέφεραν μόνο ένα μάθημα.
+Δεκαέξι παιδιά ανέφεραν μόνο ένα μάθημα.
 {{< /tl >}}
 
 3. Vergib je einen Punkt für die Umsetzung des Auftrags, einen korrekten Textbezug, die nachvollziehbare Reihenfolge und verständliche Formulierungen. Akzeptiere gleichwertige Lösungen. Ein bloßes Abschreiben erfüllt den Auftrag nicht. Bewerte denselben Fehler nur einmal.
